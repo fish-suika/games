@@ -19,6 +19,15 @@
 */
 window.GAMES = [
   {
+    id: "nikai-megusuri",
+    title: "二階から目薬",
+    genre: "2D・狙い撃ち",
+    description: "ことわざを文字どおりに。二階の窓から、下で「オーライ」と構える人の目に目薬を1滴。風と足取りを読んで入れば、次は屋上、電波塔、飛行機、宇宙……そして月から。結果は目薬差し認定証で。スマホの縦画面で遊べる。",
+    thumbnail: "thumbs/nikai-megusuri.jpg",
+    url: "https://fish-suika.github.io/nikai-megusuri/",
+    mode: "embed"
+  },
+  {
     id: "kawarawari",
     title: "割りすぎ瓦割り",
     genre: "2D・連打",
