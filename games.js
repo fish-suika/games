@@ -19,6 +19,15 @@
 */
 window.GAMES = [
   {
+    id: "last-leaf",
+    title: "窓の外の一葉",
+    genre: "2D・耐久",
+    description: "病院の窓の外、枝に残った最後の一枚の葉になって、風に耐える。長押しでしがみつき、離して力を戻す。突風の予兆を読んで、窓の向こうの人が退院する7日目まで。スマホの縦画面で遊べる。",
+    thumbnail: "thumbs/last-leaf.jpg",
+    url: "https://fish-suika.github.io/last-leaf/",
+    mode: "embed"
+  },
+  {
     id: "nikai-megusuri",
     title: "二階から目薬",
     genre: "2D・狙い撃ち",
